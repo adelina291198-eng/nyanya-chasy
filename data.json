@@ -1,15 +1,15 @@
 {
   "city": "Уфа",
-  "updated": "2026-12-19T18:13:10+05:00",
-  "updated_text": "19.12.2026 18:13 (по Уфе)",
+  "updated": "2026-12-19T22:37:06+05:00",
+  "updated_text": "19.12.2026 22:37 (по Уфе)",
   "source": "open-meteo.com",
   "days": [
     {
       "date": "2026-12-19",
       "icon": "🌨️",
-      "text": "небольшой снег",
-      "code": 71,
-      "t_min": -9,
+      "text": "снегопад",
+      "code": 85,
+      "t_min": -10,
       "t_max": -4,
       "feels_min": -13,
       "feels_max": -8,
@@ -31,11 +31,11 @@
       "text": "пасмурно",
       "code": 3,
       "t_min": -18,
-      "t_max": -9,
+      "t_max": -10,
       "feels_min": -22,
-      "feels_max": -13,
+      "feels_max": -14,
       "rain_mm": 0,
-      "rain_chance": 10,
+      "rain_chance": 8,
       "wind": 2,
       "sunrise": "09:37",
       "sunset": "16:50",
@@ -53,8 +53,8 @@
       "code": 0,
       "t_min": -22,
       "t_max": -18,
-      "feels_min": -26,
-      "feels_max": -22,
+      "feels_min": -27,
+      "feels_max": -23,
       "rain_mm": 0,
       "rain_chance": 0,
       "wind": 2,
@@ -65,7 +65,7 @@
       "walk": "home",
       "walk_title": "Лучше дома",
       "walk_why": "слишком холодно",
-      "clothes": "зимний комбинезон, двое варежек, шарф на лицо"
+      "clothes": "очень холодно: лучше остаться дома"
     }
   ]
 }
