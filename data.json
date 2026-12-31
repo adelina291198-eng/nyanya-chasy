@@ -1,38 +1,17 @@
 {
   "city": "Уфа",
-  "updated": "2026-12-31T12:56:08+05:00",
-  "updated_text": "31.12.2026 12:56 (по Уфе)",
+  "updated": "2027-01-01T01:31:22+05:00",
+  "updated_text": "01.01.2027 01:31 (по Уфе)",
   "source": "open-meteo.com",
   "days": [
-    {
-      "date": "2026-12-31",
-      "icon": "🌫️",
-      "text": "туман",
-      "code": 45,
-      "t_min": -18,
-      "t_max": -10,
-      "feels_min": -21,
-      "feels_max": -14,
-      "rain_mm": 0,
-      "rain_chance": 0,
-      "wind": 1,
-      "sunrise": "09:39",
-      "sunset": "16:58",
-      "air_index": 47,
-      "air_text": "средний",
-      "walk": "short",
-      "walk_title": "Гулять недолго",
-      "walk_why": "мороз — гулять недолго",
-      "clothes": "зимний комбинезон, двое варежек, шарф на лицо"
-    },
     {
       "date": "2027-01-01",
       "icon": "🌫️",
       "text": "туман",
       "code": 45,
-      "t_min": -22,
+      "t_min": -24,
       "t_max": -18,
-      "feels_min": -26,
+      "feels_min": -28,
       "feels_max": -22,
       "rain_mm": 0,
       "rain_chance": 0,
@@ -44,7 +23,7 @@
       "walk": "home",
       "walk_title": "Лучше дома",
       "walk_why": "слишком холодно",
-      "clothes": "зимний комбинезон, двое варежек, шарф на лицо"
+      "clothes": "очень холодно: лучше остаться дома"
     },
     {
       "date": "2027-01-02",
@@ -53,7 +32,7 @@
       "code": 45,
       "t_min": -26,
       "t_max": -20,
-      "feels_min": -30,
+      "feels_min": -31,
       "feels_max": -24,
       "rain_mm": 0,
       "rain_chance": 0,
@@ -66,6 +45,27 @@
       "walk_title": "Лучше дома",
       "walk_why": "слишком холодно",
       "clothes": "очень холодно: лучше остаться дома"
+    },
+    {
+      "date": "2027-01-03",
+      "icon": "⛅",
+      "text": "переменная облачность",
+      "code": 2,
+      "t_min": -24,
+      "t_max": -17,
+      "feels_min": -28,
+      "feels_max": -21,
+      "rain_mm": 0,
+      "rain_chance": 0,
+      "wind": 1,
+      "sunrise": "09:39",
+      "sunset": "17:02",
+      "air_index": 55,
+      "air_text": "средний",
+      "walk": "home",
+      "walk_title": "Лучше дома",
+      "walk_why": "слишком холодно",
+      "clothes": "зимний комбинезон, двое варежек, шарф на лицо"
     }
   ]
 }
